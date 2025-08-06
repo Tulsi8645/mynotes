@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "node",
+      "args": ["/fullpath/to/your/notesmcp/server.js"],
+      "env": {
+        "NOTE_API_URL": "http://localhost:5000/api/notes"
+      }
+    }
+  }
+}
